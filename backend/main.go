@@ -58,10 +58,7 @@ func main() {
 		} else {
 			// 使用 PostgreSQL
 			log.Printf("使用 PostgreSQL 数据库: %s:%d/%s", cfg.Database.Host, cfg.Database.Port, cfg.Database.Name)
-			sslMode := "require"
-			if cfg.Database.Host == "localhost" || cfg.Database.Host == "127.0.0.1" {
-				sslMode = "disable"
-			}
+			sslMode := "disable"
 			connStr := fmt.Sprintf("host=%s port=%d user=%s password=%s dbname=%s sslmode=%s",
 				cfg.Database.Host, cfg.Database.Port, cfg.Database.User, cfg.Database.Password, cfg.Database.Name, sslMode)
 			db, err = sql.Open("postgres", connStr)
@@ -121,4 +118,3 @@ func CORSMiddleware() gin.HandlerFunc {
 		c.Next()
 	}
 }
-

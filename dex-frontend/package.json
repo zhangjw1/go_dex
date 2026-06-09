@@ -20,6 +20,8 @@
     "clsx": "^2.1.1",
     "dotenv": "^16.4.0",
     "ethers": "^6.16.0",
+    "lightningcss": "^1.32.0",
+    "lightningcss-win32-x64-msvc": "^1.32.0",
     "lightweight-charts": "^5.1.0",
     "lucide-react": "^0.522.0",
     "mysql2": "^3.9.0",

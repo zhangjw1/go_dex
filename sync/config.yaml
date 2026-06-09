@@ -7,10 +7,10 @@
 #   Name: postgres
 
 Database:
-  Host: db.tqpvxiwqnlzfqefwjgox.supabase.co
+  Host: 120.79.253.115
   Port: 5432
   User: postgres
-  Password: 233333@Zj
+  Password: AI19930801520
   Name: postgres
 
 # Infura:
